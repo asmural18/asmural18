@@ -25,9 +25,3 @@ Here are some of the tools and technologies I use frequently:
 - Databases: PostgreSQL, MongoDB
 - DevOps: Docker and GitHub Actions
 - Others: Git, VS Code, Linux
-
----
-
-## 📈 GitHub Stats
-![retazo0018 GitHub stats](https://github-readme-stats.vercel.app/api?username=retazo0018&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=retazo0018&layout=compact&theme=tokyonight)
