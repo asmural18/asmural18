@@ -29,5 +29,5 @@ Here are some of the tools and technologies I use frequently:
 ---
 
 ## 📈 GitHub Stats
-![asmural18 GitHub stats](https://github-readme-stats.vercel.app/api?username=retazo0018&show_icons=true&theme=tokyonight&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=retazo0018&layout=compact&theme=tokyonight)
+![asmural18 GitHub stats](https://YOUR-PROJECT.vercel.app/api?username=retazo0018&show_icons=true&theme=tokyonight&count_private=true)
+![Top Languages](https://YOUR-PROJECT.vercel.app/api/top-langs/?username=retazo0018&layout=compact&theme=tokyonight)
